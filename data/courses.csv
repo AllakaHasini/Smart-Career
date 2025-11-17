@@ -1,0 +1,11 @@
+title,provider,duration,prerequisites,skill_tags,level,link
+Python Basics,Coursera,4 weeks,None,python programming basics,Beginner,https://example.com/python-basics
+Data Science with Python,Udemy,8 weeks,python,data analysis numpy pandas,Intermediate,https://example.com/ds-python
+Machine Learning,Coursera,12 weeks,python math,ml algorithms supervised unsupervised,Advanced,https://example.com/ml
+Web Development Bootcamp,Udemy,10 weeks,None,html css javascript frontend,Beginner,https://example.com/web
+Deep Learning Specialization,Coursera,12 weeks,python ml,neural networks deep learning,Advanced,https://example.com/dl
+SQL for Data Analysis,DataCamp,6 weeks,None,sql database queries analytics,Beginner,https://example.com/sql
+Cloud Practitioner AWS,AWS,6 weeks,None,aws cloud basics devops,Beginner,https://example.com/aws
+Cybersecurity Essentials,Cisco,10 weeks,None,cybersecurity networking security,Beginner,https://example.com/cyber
+Java Programming Basics,Coursera,6 weeks,None,java programming oops,Beginner,https://example.com/java
+AI for Everyone,Coursera,4 weeks,None,ai basics ml concepts,Beginner,https://example.com/ai
